@@ -13239,7 +13239,7 @@
             },
             "type": "array",
             "title": "Scopes",
-            "description": "Subset of read/ingest/admin/usage_aggregate"
+            "description": "Subset of read/ingest/admin/usage_aggregate/inventory_export"
           }
         },
         "type": "object",
@@ -14032,7 +14032,7 @@
         "type": "apiKey",
         "in": "header",
         "name": "X-API-Key",
-        "description": "Per-client scoped API key (`rm_<id>_<secret>`), carrying read / ingest / admin / usage_aggregate scopes. Preferred."
+        "description": "Per-client scoped API key (`rm_<id>_<secret>`), carrying read / ingest / admin / usage_aggregate / inventory_export scopes. Preferred."
       },
       "ClientPassphrase": {
         "type": "apiKey",
