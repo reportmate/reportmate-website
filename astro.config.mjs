@@ -1,8 +1,8 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
 
 export default defineConfig({
   site: 'https://reportmate.app',
-  integrations: [tailwind()],
   output: 'static',
+  // Keeps the spaces between inline elements that the newer JSX-style default drops.
+  compressHTML: true,
 });
