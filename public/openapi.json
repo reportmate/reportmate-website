@@ -21,7 +21,7 @@
           "health"
         ],
         "summary": "Health Check",
-        "description": "Health check endpoint for monitoring and load balancers.\n\n**No authentication required.**\n\n**Response:**\n- status: \"healthy\" or \"unhealthy\"\n- database: Connection status\n- version: API version",
+        "description": "Health check endpoint for monitoring and load balancers.\n\n**No authentication required.**\n\n**Response:**\n- status: \"healthy\", \"degraded\" (the database upgrade at startup failed, so\n  some requests may fail) or \"unhealthy\" (no database, with a 500)\n- database: Connection status\n- migrations: \"current\", \"failed\" or \"not_run\"\n- version: API version",
         "operationId": "health_check_api_v1_health_get",
         "responses": {
           "200": {
@@ -8518,7 +8518,7 @@
           "settings"
         ],
         "summary": "Get Settings",
-        "description": "Return the org-scoped settings document.\n\nWhen no document exists yet, returns ``{\"exists\": false, \"value\": null}`` so\nthe client can trigger first-time onboarding.",
+        "description": "Return the org-scoped settings document.\n\nWhen no document exists yet, returns ``{\"exists\": false, \"value\": null}`` so\nthe client can trigger first-time onboarding.\n\n``installs`` says whether to show the Installs section: ``setting`` is\n``general.showInstalls`` from the document (``auto``, ``on`` or ``off``),\n``hasData`` is whether any computer has reported Munki or Cimian, and\n``show`` is the result.",
         "operationId": "get_settings_api_v1_settings_get",
         "parameters": [
           {
@@ -13761,6 +13761,10 @@
             "type": "string",
             "title": "Database"
           },
+          "migrations": {
+            "type": "string",
+            "title": "Migrations"
+          },
           "version": {
             "type": "string",
             "title": "Version"
@@ -13776,6 +13780,7 @@
           "status",
           "timestamp",
           "database",
+          "migrations",
           "version"
         ],
         "title": "HealthResponse",
