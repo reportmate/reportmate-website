@@ -10,7 +10,7 @@ Source for [reportmate.app](https://reportmate.app) -- the marketing website for
 
 ## Development
 
-Development guide: [wiki](wiki/README.md)
+Development guide: [docs/development.md](docs/development.md)
 
 ```bash
 npm install
@@ -32,3 +32,7 @@ Output goes to `dist/`. A push to `main` runs `.github/workflows/deploy.yml`, wh
 - `/architecture` -- How the client, API and web app fit together
 - `/pricing` -- Self-hosted (free) + Cloud tiers
 - `/docs` -- Interactive API reference rendered from `public/openapi.json`
+
+## Documentation
+
+The [wiki](https://github.com/reportmate/reportmate-website/wiki) is published from the [`wiki/`](wiki) folder. Change a page there by pull request; edits made directly on the wiki are overwritten.

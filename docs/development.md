@@ -1,4 +1,4 @@
-# ReportMate website wiki
+# ReportMate website development guide
 
 The website owns ReportMate's public face at reportmate.app: the product overview, the feature and module breakdown, the architecture explainer, pricing, and the interactive API reference. It is a static site and holds no fleet data; the API reference reads a copy of the OpenAPI spec that the API repository exports.
 
@@ -29,4 +29,4 @@ A push to `main` runs the [deployment workflow](../.github/workflows/deploy.yml)
 
 ## Documentation ownership
 
-Keep this wiki as the entry point and update the linked pages where the facts belong. Product behaviour, API routes and module fields belong to their own repositories; the website describes them and should follow those sources rather than lead them. Examples use fictional data. Deployment inventories, credentials, provider mappings and organization-specific operations belong with their deployment owner.
+Keep this page as the entry point and update the linked pages where the facts belong. Product behaviour, API routes and module fields belong to their own repositories; the website describes them and should follow those sources rather than lead them. Examples use fictional data. Deployment inventories, credentials, provider mappings and organization-specific operations belong with their deployment owner.
