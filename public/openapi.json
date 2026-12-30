@@ -13927,6 +13927,19 @@
             "type": "array",
             "title": "Scopes",
             "description": "Subset of read/ingest/admin/usage_aggregate/inventory_export"
+          },
+          "expires_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expires At",
+            "description": "Optional future expiration with a timezone"
           }
         },
         "type": "object",
